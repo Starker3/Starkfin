@@ -1,0 +1,24 @@
+//
+// Swiftfin is subject to the terms of the Mozilla Public
+// License, v2.0. If a copy of the MPL was not distributed with this
+// file, you can obtain one at https://mozilla.org/MPL/2.0/.
+//
+// Copyright (c) 2025 Jellyfin & Jellyfin Contributors
+//
+
+DEVELOPMENT_TEAM = 
+// Starkfin: a side-by-side test copy (its own app ID, keychain, settings and link name) is built by
+// overriding these on the xcodebuild command line, for example STARKFIN_BUNDLE_SUFFIX=.test
+// STARKFIN_DISPLAY_NAME="Starkfin Test" and all three STARKFIN_URL_SCHEME* set to starkfin-test.
+// The suffix, not PRODUCT_BUNDLE_IDENTIFIER itself, so the Top Shelf extension keeps "<app id>.topshelf".
+STARKFIN_BUNDLE_SUFFIX =
+// A placeholder: set your own PRODUCT_BUNDLE_IDENTIFIER (ending in $(STARKFIN_BUNDLE_SUFFIX)) in DevelopmentTeam.xcconfig.
+PRODUCT_BUNDLE_IDENTIFIER = com.example.starkfin$(STARKFIN_BUNDLE_SUFFIX)
+STARKFIN_DISPLAY_NAME = Starkfin
+// The tvOS app's link names. A test copy sets all three to its own name, so Home Assistant's
+// starkfin:// links always reach the real app.
+STARKFIN_URL_SCHEME = starkfin
+STARKFIN_URL_SCHEME_SWIFTFIN = swiftfin
+STARKFIN_URL_SCHEME_JELLYFIN = jellyfin
+
+#include? "DevelopmentTeam.xcconfig"

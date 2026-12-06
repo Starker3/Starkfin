@@ -1,0 +1,7 @@
+{
+  "images" : [
+    { "filename" : "header.png", "idiom" : "tv", "scale" : "1x" },
+    { "filename" : "header@2x.png", "idiom" : "tv", "scale" : "2x" }
+  ],
+  "info" : { "author" : "xcode", "version" : 1 }
+}

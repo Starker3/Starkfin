@@ -1,0 +1,8 @@
+{
+  "images" : [
+    { "filename" : "StarkfinMark.png", "idiom" : "universal", "scale" : "1x" },
+    { "filename" : "StarkfinMark@2x.png", "idiom" : "universal", "scale" : "2x" },
+    { "filename" : "StarkfinMark@3x.png", "idiom" : "universal", "scale" : "3x" }
+  ],
+  "info" : { "author" : "xcode", "version" : 1 }
+}

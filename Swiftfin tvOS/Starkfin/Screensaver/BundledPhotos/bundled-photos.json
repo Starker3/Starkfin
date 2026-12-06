@@ -1,0 +1,62 @@
+[
+  {
+    "id": "machhapuchhre-nepal",
+    "place": "Machhapuchhre, Annapurna region, Gandaki, Nepal",
+    "credit": "Photo: Bijay Chaurasia, CC BY-SA 4.0",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Machhapuchhre_or_Fishtail_Mountain_6,993_m_(22,943_ft)-_IMG_5246.jpg",
+    "clock": "top-left",
+    "caption": "bottom-left"
+  },
+  {
+    "id": "reynisfjara-iceland",
+    "place": "Reynisfjara, Suðurland, Iceland",
+    "credit": "Photo: Diego Delso, CC BY-SA 4.0",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reynisfjara,_Suðurland,_Islandia,_2014-08-17,_DD_164.JPG",
+    "clock": "top-left",
+    "caption": "bottom-left"
+  },
+  {
+    "id": "sossusvlei-dune",
+    "place": "Sossusvlei, Namib-Naukluft National Park, Namibia",
+    "credit": "Photo: Daniel Kraft, CC BY-SA 3.0",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sossusvlei_Dune_Rippled_cropped.jpg",
+    "clock": "top-left",
+    "caption": "bottom-left"
+  },
+  {
+    "id": "table-iceberg-sjuoyane",
+    "place": "Sjuøyane, Svalbard, Norway",
+    "credit": "Photo: Andreas Weith, CC BY-SA 4.0",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Table_iceberg_west_of_Sjuøyane,_Arctic_ocean.jpg",
+    "clock": "top-right",
+    "caption": "bottom-right"
+  },
+  {
+    "id": "aurora-saana-fell",
+    "place": "Saana fell, Kilpisjärvi, Lapland, Finland",
+    "credit": "Photo: WikiLucas00, CC BY-SA 4.0",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aurora_borealis_over_Saana_fell.jpg",
+    "clock": "top-right",
+    "caption": "bottom-right"
+  },
+  {
+    "id": "grose-valley-nsw",
+    "place": "Grose Valley, Blue Mountains, New South Wales, Australia",
+    "credit": "Photo: Diliff, CC BY-SA 3.0",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grose_Valley,_NSW,_Australia_-_April_2013.jpg",
+    "clock": "top-right",
+    "caption": "bottom-right"
+  }
+]

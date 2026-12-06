@@ -1,0 +1,52 @@
+//
+// Swiftfin is subject to the terms of the Mozilla Public
+// License, v2.0. If a copy of the MPL was not distributed with this
+// file, you can obtain one at https://mozilla.org/MPL/2.0/.
+//
+// Copyright (c) 2026 Jellyfin & Jellyfin Contributors
+//
+
+import JellyfinAPI
+import SwiftUI
+
+extension NavigationRoute {
+
+    static var aboutApp: NavigationRoute {
+        NavigationRoute(
+            id: "about-app"
+        ) {
+            AboutAppView()
+        }
+    }
+
+    #if os(iOS)
+    static var appPermissions: NavigationRoute {
+        NavigationRoute(
+            id: "app-permissions"
+        ) {
+            AppPermissionsView()
+        }
+    }
+
+    #endif
+
+    #if !os(tvOS)
+    // Starkfin: tvOS has one app icon, so the selector isn't in the tvOS target.
+    static var appIconSelector: NavigationRoute {
+        NavigationRoute(
+            id: "app-icon-selector"
+        ) {
+            AppIconSelectorView()
+        }
+    }
+    #endif
+
+    static var appSettings: NavigationRoute {
+        NavigationRoute(
+            id: "app-settings",
+            style: .sheet
+        ) {
+            AppSettingsView()
+        }
+    }
+}

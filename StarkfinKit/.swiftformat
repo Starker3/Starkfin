@@ -1,0 +1,2 @@
+# Starkfin's own code: same MPL-2.0 header as the rest of the app, with Starkfin as the copyright holder.
+--header "\nStarkfin is subject to the terms of the Mozilla Public\nLicense, v2.0. If a copy of the MPL was not distributed with this\nfile, you can obtain one at https://mozilla.org/MPL/2.0/.\n\nCopyright (c) 2026 Starkfin contributors\n"
